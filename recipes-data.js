@@ -2321,10 +2321,6 @@ const RECIPES_DATA = [
     "imageUrl": "Images/image20.jpg",
     "groceries": [
       {
-        "text": "מצרכים:",
-        "bold": true
-      },
-      {
         "text": "500 גרם בשר טחון",
         "bold": false
       },
