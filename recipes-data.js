@@ -2541,5 +2541,87 @@ const RECIPES_DATA = [
         "bold": false
       }
     ]
+  },
+  {
+    "index": 21,
+    "name": "סופגניות שמנת קטנות",
+    "category": "אפיה",
+    "imageUrl": "Images/image22.jpg",
+    "groceries": [
+      {
+        "text": "½2 כוסות קמח תופח",
+        "bold": false
+      },
+      {
+        "text": "4 כפות סוכר",
+        "bold": false
+      },
+      {
+        "text": "קורט מלח",
+        "bold": false
+      },
+      {
+        "text": "2 סוכר וניל",
+        "bold": false
+      },
+      {
+        "text": "2 ביצים",
+        "bold": false
+      },
+      {
+        "text": "קופסא קוטג",
+        "bold": false
+      },
+      {
+        "text": "קופסא שמנת חמוצה",
+        "bold": false
+      },
+      {
+        "text": "מעט גרידת לימון (לא חייב)",
+        "bold": false
+      },
+      {
+        "text": "שמן לטיגון",
+        "bold": false
+      },
+      {
+        "text": "אבקת סוכר לעיטור",
+        "bold": false
+      },
+      {
+        "text": "אפשר להוסיף שוקולד צ'יפס בתוך הבצק",
+        "bold": false
+      },
+      {
+        "text": "",
+        "bold": false
+      }
+    ],
+    "instructions": [
+      {
+        "text": "לערבב את כל החומרים בקערה, הבצק יוצא דביק.",
+        "bold": false
+      },
+      {
+        "text": "בעזרת ידיים רטובות ליצור כדורים ולטגן בשמן עמוק.",
+        "bold": false
+      },
+      {
+        "text": "לטגן על אש בינונית ואז לסנן ולפזר מעל אבקת סוכר.",
+        "bold": false
+      },
+      {
+        "text": "הערה:",
+        "bold": true
+      },
+      {
+        "text": "הקמח נמדד בכוס קרטון ח\"פ.",
+        "bold": false
+      },
+      {
+        "text": "",
+        "bold": false
+      }
+    ]
   }
 ];
